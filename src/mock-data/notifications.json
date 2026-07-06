@@ -1,0 +1,12 @@
+{
+  "notifications": [
+    { "id": 1, "category": "Academic", "title": "Mid-term marks published", "message": "DBMS mid-term results are now available on your profile.", "time": "2 hours ago", "priority": "high", "read": false, "pinned": true },
+    { "id": 2, "category": "Placement", "title": "Placement drive: TechNova Inc.", "message": "Registration closes Friday. CGPA cutoff 7.5.", "time": "5 hours ago", "priority": "high", "read": false, "pinned": false },
+    { "id": 3, "category": "Exam", "title": "AI mid-term scheduled", "message": "Artificial Intelligence mid-term on Jul 14, Hall A.", "time": "1 day ago", "priority": "medium", "read": true, "pinned": false },
+    { "id": 4, "category": "Fees", "title": "Fee payment reminder", "message": "₹45,000 due by Aug 15, 2026.", "time": "1 day ago", "priority": "high", "read": false, "pinned": false },
+    { "id": 5, "category": "Events", "title": "Tech Fest registrations open", "message": "Register your team for the Campus Tech Fest 2026.", "time": "2 days ago", "priority": "low", "read": true, "pinned": false },
+    { "id": 6, "category": "Announcements", "title": "Library hours extended", "message": "Central library now open till 11 PM during exams.", "time": "3 days ago", "priority": "low", "read": true, "pinned": false },
+    { "id": 7, "category": "System", "title": "Scheduled maintenance", "message": "Portal will be unavailable Sunday 2-4 AM.", "time": "4 days ago", "priority": "low", "read": true, "pinned": false },
+    { "id": 8, "category": "Academic", "title": "Assignment deadline extended", "message": "OS Assignment 4 deadline moved to Jul 10.", "time": "5 days ago", "priority": "medium", "read": true, "pinned": false }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "kpis": [
+    { "id": "students", "label": "Total Students", "value": 4820, "change": 4.2, "trend": [12, 18, 14, 22, 20, 28, 26], "icon": "Users", "color": "primary" },
+    { "id": "courses", "label": "Active Courses", "value": 58, "change": 2.1, "trend": [8, 9, 7, 10, 12, 11, 13], "icon": "BookOpen", "color": "secondary" },
+    { "id": "attendance", "label": "Attendance", "value": 92, "suffix": "%", "change": 1.4, "trend": [88, 89, 90, 91, 90, 92, 92], "icon": "CalendarCheck2", "color": "success" },
+    { "id": "cgpa", "label": "CGPA", "value": 8.7, "change": 0.3, "trend": [8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7], "icon": "GraduationCap", "color": "warning" },
+    { "id": "assignments", "label": "Assignments", "value": 14, "change": -2, "trend": [20, 18, 17, 16, 15, 14, 14], "icon": "ClipboardList", "color": "danger" },
+    { "id": "certificates", "label": "Certificates", "value": 9, "change": 12.5, "trend": [3, 4, 5, 6, 7, 8, 9], "icon": "Award", "color": "primary" }
+  ],
+  "attendanceTrend": [
+    { "month": "Jan", "attendance": 88 }, { "month": "Feb", "attendance": 90 },
+    { "month": "Mar", "attendance": 86 }, { "month": "Apr", "attendance": 91 },
+    { "month": "May", "attendance": 93 }, { "month": "Jun", "attendance": 92 }
+  ],
+  "gpaTrend": [
+    { "semester": "S1", "gpa": 7.8 }, { "semester": "S2", "gpa": 8.0 },
+    { "semester": "S3", "gpa": 8.1 }, { "semester": "S4", "gpa": 8.3 },
+    { "semester": "S5", "gpa": 8.5 }, { "semester": "S6", "gpa": 8.7 }
+  ],
+  "subjectPerformance": [
+    { "subject": "DSA", "score": 88 }, { "subject": "OS", "score": 76 },
+    { "subject": "DBMS", "score": 91 }, { "subject": "CN", "score": 82 },
+    { "subject": "AI", "score": 95 }
+  ],
+  "courseCompletion": [
+    { "name": "Completed", "value": 68 }, { "name": "In Progress", "value": 24 }, { "name": "Not Started", "value": 8 }
+  ],
+  "schedule": [
+    { "id": 1, "subject": "Data Structures", "faculty": "Dr. R. Menon", "room": "LH-204", "time": "09:00 AM", "status": "completed" },
+    { "id": 2, "subject": "Operating Systems", "faculty": "Prof. K. Iyer", "room": "LH-108", "time": "10:30 AM", "status": "live" },
+    { "id": 3, "subject": "Database Systems Lab", "faculty": "Dr. S. Rao", "room": "Lab-3", "time": "12:00 PM", "status": "upcoming" },
+    { "id": 4, "subject": "Computer Networks", "faculty": "Prof. A. Verma", "room": "LH-301", "time": "02:00 PM", "status": "upcoming" }
+  ],
+  "exams": [
+    { "id": 1, "subject": "Artificial Intelligence", "faculty": "Dr. N. Kapoor", "date": "2026-07-14T09:00:00", "duration": "3 hrs", "hall": "Hall A", "type": "Mid-Term" },
+    { "id": 2, "subject": "Computer Networks", "faculty": "Prof. A. Verma", "date": "2026-07-18T09:00:00", "duration": "3 hrs", "hall": "Hall C", "type": "Mid-Term" },
+    { "id": 3, "subject": "Database Systems", "faculty": "Dr. S. Rao", "date": "2026-07-22T13:00:00", "duration": "2 hrs", "hall": "Hall B", "type": "Practical" }
+  ],
+  "activity": [
+    { "id": 1, "type": "assignment", "text": "Submitted Assignment 4 for Operating Systems", "time": "2 hours ago" },
+    { "id": 2, "type": "attendance", "text": "Attendance updated for Computer Networks", "time": "5 hours ago" },
+    { "id": 3, "type": "marks", "text": "Mid-term marks published for DBMS", "time": "1 day ago" },
+    { "id": 4, "type": "course", "text": "Enrolled in Advanced Machine Learning", "time": "2 days ago" },
+    { "id": 5, "type": "certificate", "text": "Earned certificate: Cloud Fundamentals", "time": "4 days ago" }
+  ]
+}

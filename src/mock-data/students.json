@@ -1,0 +1,1025 @@
+{
+  "students": [
+    {
+      "id": "CSE21B101",
+      "name": "Aditya Kapoor",
+      "avatar": "https://i.pravatar.cc/100?img=1",
+      "department": "Civil",
+      "semester": 4,
+      "email": "aditya.kapoor1@studentmail.edu",
+      "phone": "+91 9860285344",
+      "attendance": 81,
+      "cgpa": 6.9,
+      "status": "Inactive",
+      "skills": [
+        "ML",
+        "Cloud",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B102",
+      "name": "Rohan Mehta",
+      "avatar": "https://i.pravatar.cc/100?img=2",
+      "department": "Computer Science",
+      "semester": 3,
+      "email": "rohan.mehta2@studentmail.edu",
+      "phone": "+91 9653541451",
+      "attendance": 69,
+      "cgpa": 8.2,
+      "status": "Probation",
+      "skills": [
+        "Python",
+        "Node.js",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B103",
+      "name": "Diya Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=3",
+      "department": "Mechanical",
+      "semester": 3,
+      "email": "diya.iyer3@studentmail.edu",
+      "phone": "+91 9713454746",
+      "attendance": 84,
+      "cgpa": 8.5,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "SQL",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B104",
+      "name": "Dev Menon",
+      "avatar": "https://i.pravatar.cc/100?img=4",
+      "department": "Information Tech",
+      "semester": 4,
+      "email": "dev.menon4@studentmail.edu",
+      "phone": "+91 9395480304",
+      "attendance": 91,
+      "cgpa": 6.7,
+      "status": "Probation",
+      "skills": [
+        "ML",
+        "Cloud",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B105",
+      "name": "Anika Bose",
+      "avatar": "https://i.pravatar.cc/100?img=5",
+      "department": "Information Tech",
+      "semester": 2,
+      "email": "anika.bose5@studentmail.edu",
+      "phone": "+91 9365899558",
+      "attendance": 92,
+      "cgpa": 6.7,
+      "status": "Inactive",
+      "skills": [
+        "SQL",
+        "Node.js",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B106",
+      "name": "Tara Bose",
+      "avatar": "https://i.pravatar.cc/100?img=6",
+      "department": "Civil",
+      "semester": 3,
+      "email": "tara.bose6@studentmail.edu",
+      "phone": "+91 9202399081",
+      "attendance": 76,
+      "cgpa": 8.3,
+      "status": "Probation",
+      "skills": [
+        "Java",
+        "ML",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B107",
+      "name": "Sara Menon",
+      "avatar": "https://i.pravatar.cc/100?img=7",
+      "department": "Civil",
+      "semester": 3,
+      "email": "sara.menon7@studentmail.edu",
+      "phone": "+91 9417261673",
+      "attendance": 70,
+      "cgpa": 9.4,
+      "status": "Inactive",
+      "skills": [
+        "Cloud",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B108",
+      "name": "Ishaan Reddy",
+      "avatar": "https://i.pravatar.cc/100?img=8",
+      "department": "Electronics",
+      "semester": 6,
+      "email": "ishaan.reddy8@studentmail.edu",
+      "phone": "+91 9319340396",
+      "attendance": 89,
+      "cgpa": 8.6,
+      "status": "Inactive",
+      "skills": [
+        "Node.js",
+        "Java",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B109",
+      "name": "Anika Reddy",
+      "avatar": "https://i.pravatar.cc/100?img=9",
+      "department": "Information Tech",
+      "semester": 4,
+      "email": "anika.reddy9@studentmail.edu",
+      "phone": "+91 9178193970",
+      "attendance": 83,
+      "cgpa": 8.6,
+      "status": "Active",
+      "skills": [
+        "React",
+        "Python",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B110",
+      "name": "Diya Bose",
+      "avatar": "https://i.pravatar.cc/100?img=10",
+      "department": "Civil",
+      "semester": 7,
+      "email": "diya.bose10@studentmail.edu",
+      "phone": "+91 9507098578",
+      "attendance": 76,
+      "cgpa": 6.6,
+      "status": "Probation",
+      "skills": [
+        "Node.js",
+        "Python",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "CSE21B111",
+      "name": "Vihaan Mehta",
+      "avatar": "https://i.pravatar.cc/100?img=11",
+      "department": "Mechanical",
+      "semester": 5,
+      "email": "vihaan.mehta11@studentmail.edu",
+      "phone": "+91 9546608000",
+      "attendance": 94,
+      "cgpa": 6.4,
+      "status": "Inactive",
+      "skills": [
+        "ML",
+        "SQL",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B112",
+      "name": "Yash Verma",
+      "avatar": "https://i.pravatar.cc/100?img=12",
+      "department": "Civil",
+      "semester": 4,
+      "email": "yash.verma12@studentmail.edu",
+      "phone": "+91 9645733209",
+      "attendance": 88,
+      "cgpa": 8.0,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "Node.js",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B113",
+      "name": "Yash Chatterjee",
+      "avatar": "https://i.pravatar.cc/100?img=13",
+      "department": "Mechanical",
+      "semester": 6,
+      "email": "yash.chatterjee13@studentmail.edu",
+      "phone": "+91 9695815923",
+      "attendance": 73,
+      "cgpa": 8.3,
+      "status": "Probation",
+      "skills": [
+        "React",
+        "Node.js",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B114",
+      "name": "Anika Verma",
+      "avatar": "https://i.pravatar.cc/100?img=14",
+      "department": "Information Tech",
+      "semester": 3,
+      "email": "anika.verma14@studentmail.edu",
+      "phone": "+91 9495680200",
+      "attendance": 69,
+      "cgpa": 6.8,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "Python",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B115",
+      "name": "Neha Kapoor",
+      "avatar": "https://i.pravatar.cc/100?img=15",
+      "department": "Civil",
+      "semester": 6,
+      "email": "neha.kapoor15@studentmail.edu",
+      "phone": "+91 9731775008",
+      "attendance": 98,
+      "cgpa": 8.1,
+      "status": "Active",
+      "skills": [
+        "Python",
+        "ML",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B116",
+      "name": "Yash Sharma",
+      "avatar": "https://i.pravatar.cc/100?img=16",
+      "department": "Computer Science",
+      "semester": 4,
+      "email": "yash.sharma16@studentmail.edu",
+      "phone": "+91 9276149076",
+      "attendance": 92,
+      "cgpa": 8.5,
+      "status": "Active",
+      "skills": [
+        "React",
+        "Python",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B117",
+      "name": "Diya Singh",
+      "avatar": "https://i.pravatar.cc/100?img=17",
+      "department": "Information Tech",
+      "semester": 7,
+      "email": "diya.singh17@studentmail.edu",
+      "phone": "+91 9175874926",
+      "attendance": 74,
+      "cgpa": 6.6,
+      "status": "Inactive",
+      "skills": [
+        "ML",
+        "React",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B118",
+      "name": "Ananya Kapoor",
+      "avatar": "https://i.pravatar.cc/100?img=18",
+      "department": "Civil",
+      "semester": 1,
+      "email": "ananya.kapoor18@studentmail.edu",
+      "phone": "+91 9101988116",
+      "attendance": 86,
+      "cgpa": 8.0,
+      "status": "Active",
+      "skills": [
+        "Python",
+        "Node.js",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B119",
+      "name": "Aarav Kapoor",
+      "avatar": "https://i.pravatar.cc/100?img=19",
+      "department": "Information Tech",
+      "semester": 4,
+      "email": "aarav.kapoor19@studentmail.edu",
+      "phone": "+91 9592608775",
+      "attendance": 98,
+      "cgpa": 9.0,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "Python",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "CSE21B120",
+      "name": "Myra Nair",
+      "avatar": "https://i.pravatar.cc/100?img=20",
+      "department": "Electronics",
+      "semester": 8,
+      "email": "myra.nair20@studentmail.edu",
+      "phone": "+91 9332940267",
+      "attendance": 79,
+      "cgpa": 9.0,
+      "status": "Inactive",
+      "skills": [
+        "SQL",
+        "ML",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B121",
+      "name": "Ishaan Patel",
+      "avatar": "https://i.pravatar.cc/100?img=21",
+      "department": "Information Tech",
+      "semester": 1,
+      "email": "ishaan.patel21@studentmail.edu",
+      "phone": "+91 9789814098",
+      "attendance": 89,
+      "cgpa": 9.2,
+      "status": "Active",
+      "skills": [
+        "Java",
+        "Figma",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B122",
+      "name": "Ananya Bose",
+      "avatar": "https://i.pravatar.cc/100?img=22",
+      "department": "Civil",
+      "semester": 2,
+      "email": "ananya.bose22@studentmail.edu",
+      "phone": "+91 9228149362",
+      "attendance": 81,
+      "cgpa": 9.3,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "Figma",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B123",
+      "name": "Rohan Gupta",
+      "avatar": "https://i.pravatar.cc/100?img=23",
+      "department": "Civil",
+      "semester": 5,
+      "email": "rohan.gupta23@studentmail.edu",
+      "phone": "+91 9953433832",
+      "attendance": 74,
+      "cgpa": 8.8,
+      "status": "Active",
+      "skills": [
+        "ML",
+        "React",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B124",
+      "name": "Aarav Singh",
+      "avatar": "https://i.pravatar.cc/100?img=24",
+      "department": "Mechanical",
+      "semester": 7,
+      "email": "aarav.singh24@studentmail.edu",
+      "phone": "+91 9859791045",
+      "attendance": 94,
+      "cgpa": 7.3,
+      "status": "Active",
+      "skills": [
+        "React",
+        "SQL",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B125",
+      "name": "Sara Bose",
+      "avatar": "https://i.pravatar.cc/100?img=25",
+      "department": "Mechanical",
+      "semester": 2,
+      "email": "sara.bose25@studentmail.edu",
+      "phone": "+91 9833785821",
+      "attendance": 76,
+      "cgpa": 9.0,
+      "status": "Probation",
+      "skills": [
+        "SQL",
+        "Figma",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B126",
+      "name": "Myra Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=26",
+      "department": "Mechanical",
+      "semester": 1,
+      "email": "myra.iyer26@studentmail.edu",
+      "phone": "+91 9827478277",
+      "attendance": 68,
+      "cgpa": 7.9,
+      "status": "Active",
+      "skills": [
+        "Figma",
+        "ML",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B127",
+      "name": "Dev Mehta",
+      "avatar": "https://i.pravatar.cc/100?img=27",
+      "department": "Electronics",
+      "semester": 3,
+      "email": "dev.mehta27@studentmail.edu",
+      "phone": "+91 9496596393",
+      "attendance": 68,
+      "cgpa": 8.2,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "ML",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B128",
+      "name": "Anika Das",
+      "avatar": "https://i.pravatar.cc/100?img=28",
+      "department": "Information Tech",
+      "semester": 8,
+      "email": "anika.das28@studentmail.edu",
+      "phone": "+91 9254169463",
+      "attendance": 97,
+      "cgpa": 7.7,
+      "status": "Probation",
+      "skills": [
+        "Python",
+        "Java",
+        "SQL"
+      ]
+    },
+    {
+      "id": "CSE21B129",
+      "name": "Yash Rao",
+      "avatar": "https://i.pravatar.cc/100?img=29",
+      "department": "Information Tech",
+      "semester": 2,
+      "email": "yash.rao29@studentmail.edu",
+      "phone": "+91 9598229570",
+      "attendance": 95,
+      "cgpa": 6.4,
+      "status": "Probation",
+      "skills": [
+        "Java",
+        "Python",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B130",
+      "name": "Neha Chatterjee",
+      "avatar": "https://i.pravatar.cc/100?img=30",
+      "department": "Electronics",
+      "semester": 2,
+      "email": "neha.chatterjee30@studentmail.edu",
+      "phone": "+91 9366745507",
+      "attendance": 98,
+      "cgpa": 6.7,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "React",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B131",
+      "name": "Karan Verma",
+      "avatar": "https://i.pravatar.cc/100?img=31",
+      "department": "Computer Science",
+      "semester": 3,
+      "email": "karan.verma31@studentmail.edu",
+      "phone": "+91 9171358773",
+      "attendance": 69,
+      "cgpa": 6.6,
+      "status": "Probation",
+      "skills": [
+        "Node.js",
+        "ML",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B132",
+      "name": "Rohan Rao",
+      "avatar": "https://i.pravatar.cc/100?img=32",
+      "department": "Electronics",
+      "semester": 8,
+      "email": "rohan.rao32@studentmail.edu",
+      "phone": "+91 9490813313",
+      "attendance": 87,
+      "cgpa": 9.6,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "React",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B133",
+      "name": "Aarav Chatterjee",
+      "avatar": "https://i.pravatar.cc/100?img=33",
+      "department": "Computer Science",
+      "semester": 8,
+      "email": "aarav.chatterjee33@studentmail.edu",
+      "phone": "+91 9517907635",
+      "attendance": 92,
+      "cgpa": 9.3,
+      "status": "Active",
+      "skills": [
+        "Python",
+        "React",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B134",
+      "name": "Ananya Nair",
+      "avatar": "https://i.pravatar.cc/100?img=34",
+      "department": "Computer Science",
+      "semester": 7,
+      "email": "ananya.nair34@studentmail.edu",
+      "phone": "+91 9671003284",
+      "attendance": 84,
+      "cgpa": 6.6,
+      "status": "Active",
+      "skills": [
+        "Java",
+        "Cloud",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B135",
+      "name": "Dev Nair",
+      "avatar": "https://i.pravatar.cc/100?img=35",
+      "department": "Mechanical",
+      "semester": 6,
+      "email": "dev.nair35@studentmail.edu",
+      "phone": "+91 9953458953",
+      "attendance": 76,
+      "cgpa": 8.2,
+      "status": "Active",
+      "skills": [
+        "Figma",
+        "Python",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B136",
+      "name": "Vihaan Patel",
+      "avatar": "https://i.pravatar.cc/100?img=36",
+      "department": "Civil",
+      "semester": 2,
+      "email": "vihaan.patel36@studentmail.edu",
+      "phone": "+91 9721760142",
+      "attendance": 94,
+      "cgpa": 7.4,
+      "status": "Active",
+      "skills": [
+        "SQL",
+        "Node.js",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B137",
+      "name": "Rohan Nair",
+      "avatar": "https://i.pravatar.cc/100?img=37",
+      "department": "Electronics",
+      "semester": 2,
+      "email": "rohan.nair37@studentmail.edu",
+      "phone": "+91 9435573833",
+      "attendance": 97,
+      "cgpa": 9.5,
+      "status": "Inactive",
+      "skills": [
+        "React",
+        "Node.js",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B138",
+      "name": "Vihaan Singh",
+      "avatar": "https://i.pravatar.cc/100?img=38",
+      "department": "Electronics",
+      "semester": 6,
+      "email": "vihaan.singh38@studentmail.edu",
+      "phone": "+91 9812890883",
+      "attendance": 73,
+      "cgpa": 7.1,
+      "status": "Inactive",
+      "skills": [
+        "Cloud",
+        "Node.js",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B139",
+      "name": "Kabir Reddy",
+      "avatar": "https://i.pravatar.cc/100?img=39",
+      "department": "Electronics",
+      "semester": 3,
+      "email": "kabir.reddy39@studentmail.edu",
+      "phone": "+91 9718429276",
+      "attendance": 93,
+      "cgpa": 6.3,
+      "status": "Probation",
+      "skills": [
+        "React",
+        "Java",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B140",
+      "name": "Ishaan Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=40",
+      "department": "Information Tech",
+      "semester": 7,
+      "email": "ishaan.iyer40@studentmail.edu",
+      "phone": "+91 9139929608",
+      "attendance": 67,
+      "cgpa": 8.6,
+      "status": "Inactive",
+      "skills": [
+        "Java",
+        "SQL",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B141",
+      "name": "Reyansh Chatterjee",
+      "avatar": "https://i.pravatar.cc/100?img=41",
+      "department": "Computer Science",
+      "semester": 4,
+      "email": "reyansh.chatterjee41@studentmail.edu",
+      "phone": "+91 9754244114",
+      "attendance": 82,
+      "cgpa": 9.1,
+      "status": "Inactive",
+      "skills": [
+        "Python",
+        "Node.js",
+        "SQL"
+      ]
+    },
+    {
+      "id": "CSE21B142",
+      "name": "Rohan Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=42",
+      "department": "Computer Science",
+      "semester": 6,
+      "email": "rohan.iyer42@studentmail.edu",
+      "phone": "+91 9882245709",
+      "attendance": 85,
+      "cgpa": 8.8,
+      "status": "Inactive",
+      "skills": [
+        "Java",
+        "SQL",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "CSE21B143",
+      "name": "Myra Chatterjee",
+      "avatar": "https://i.pravatar.cc/100?img=43",
+      "department": "Information Tech",
+      "semester": 3,
+      "email": "myra.chatterjee43@studentmail.edu",
+      "phone": "+91 9471517068",
+      "attendance": 91,
+      "cgpa": 9.1,
+      "status": "Active",
+      "skills": [
+        "SQL",
+        "Node.js",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B144",
+      "name": "Myra Bose",
+      "avatar": "https://i.pravatar.cc/100?img=44",
+      "department": "Information Tech",
+      "semester": 7,
+      "email": "myra.bose44@studentmail.edu",
+      "phone": "+91 9919822920",
+      "attendance": 77,
+      "cgpa": 6.4,
+      "status": "Probation",
+      "skills": [
+        "Figma",
+        "SQL",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B145",
+      "name": "Neha Das",
+      "avatar": "https://i.pravatar.cc/100?img=45",
+      "department": "Computer Science",
+      "semester": 3,
+      "email": "neha.das45@studentmail.edu",
+      "phone": "+91 9617151994",
+      "attendance": 93,
+      "cgpa": 7.9,
+      "status": "Inactive",
+      "skills": [
+        "React",
+        "Node.js",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B146",
+      "name": "Karan Reddy",
+      "avatar": "https://i.pravatar.cc/100?img=46",
+      "department": "Electronics",
+      "semester": 4,
+      "email": "karan.reddy46@studentmail.edu",
+      "phone": "+91 9753744828",
+      "attendance": 74,
+      "cgpa": 6.9,
+      "status": "Probation",
+      "skills": [
+        "Cloud",
+        "Figma",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B147",
+      "name": "Dev Singh",
+      "avatar": "https://i.pravatar.cc/100?img=47",
+      "department": "Electronics",
+      "semester": 6,
+      "email": "dev.singh47@studentmail.edu",
+      "phone": "+91 9117091167",
+      "attendance": 74,
+      "cgpa": 7.1,
+      "status": "Active",
+      "skills": [
+        "SQL",
+        "React",
+        "Python"
+      ]
+    },
+    {
+      "id": "CSE21B148",
+      "name": "Aarav Bose",
+      "avatar": "https://i.pravatar.cc/100?img=48",
+      "department": "Computer Science",
+      "semester": 8,
+      "email": "aarav.bose48@studentmail.edu",
+      "phone": "+91 9374744653",
+      "attendance": 87,
+      "cgpa": 8.6,
+      "status": "Active",
+      "skills": [
+        "SQL",
+        "Node.js",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "CSE21B149",
+      "name": "Ishaan Rao",
+      "avatar": "https://i.pravatar.cc/100?img=49",
+      "department": "Information Tech",
+      "semester": 7,
+      "email": "ishaan.rao49@studentmail.edu",
+      "phone": "+91 9558555916",
+      "attendance": 91,
+      "cgpa": 6.6,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "Figma",
+        "SQL"
+      ]
+    },
+    {
+      "id": "CSE21B150",
+      "name": "Aditya Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=50",
+      "department": "Information Tech",
+      "semester": 6,
+      "email": "aditya.iyer50@studentmail.edu",
+      "phone": "+91 9656629400",
+      "attendance": 85,
+      "cgpa": 6.7,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "Java",
+        "React"
+      ]
+    },
+    {
+      "id": "CSE21B151",
+      "name": "Neha Menon",
+      "avatar": "https://i.pravatar.cc/100?img=51",
+      "department": "Electronics",
+      "semester": 5,
+      "email": "neha.menon51@studentmail.edu",
+      "phone": "+91 9692163868",
+      "attendance": 86,
+      "cgpa": 7.4,
+      "status": "Inactive",
+      "skills": [
+        "React",
+        "Node.js",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B152",
+      "name": "Aditya Verma",
+      "avatar": "https://i.pravatar.cc/100?img=52",
+      "department": "Electronics",
+      "semester": 6,
+      "email": "aditya.verma52@studentmail.edu",
+      "phone": "+91 9146427719",
+      "attendance": 70,
+      "cgpa": 7.3,
+      "status": "Active",
+      "skills": [
+        "ML",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "CSE21B153",
+      "name": "Kabir Das",
+      "avatar": "https://i.pravatar.cc/100?img=53",
+      "department": "Information Tech",
+      "semester": 1,
+      "email": "kabir.das53@studentmail.edu",
+      "phone": "+91 9970415882",
+      "attendance": 70,
+      "cgpa": 7.3,
+      "status": "Active",
+      "skills": [
+        "Node.js",
+        "Java",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B154",
+      "name": "Rohan Menon",
+      "avatar": "https://i.pravatar.cc/100?img=54",
+      "department": "Information Tech",
+      "semester": 8,
+      "email": "rohan.menon54@studentmail.edu",
+      "phone": "+91 9318275534",
+      "attendance": 96,
+      "cgpa": 8.2,
+      "status": "Inactive",
+      "skills": [
+        "Figma",
+        "Python",
+        "Java"
+      ]
+    },
+    {
+      "id": "CSE21B155",
+      "name": "Sara Gupta",
+      "avatar": "https://i.pravatar.cc/100?img=55",
+      "department": "Information Tech",
+      "semester": 3,
+      "email": "sara.gupta55@studentmail.edu",
+      "phone": "+91 9125263111",
+      "attendance": 76,
+      "cgpa": 9.8,
+      "status": "Active",
+      "skills": [
+        "Figma",
+        "React",
+        "SQL"
+      ]
+    },
+    {
+      "id": "CSE21B156",
+      "name": "Arjun Verma",
+      "avatar": "https://i.pravatar.cc/100?img=56",
+      "department": "Civil",
+      "semester": 7,
+      "email": "arjun.verma56@studentmail.edu",
+      "phone": "+91 9162597910",
+      "attendance": 74,
+      "cgpa": 9.7,
+      "status": "Active",
+      "skills": [
+        "Python",
+        "Java",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B157",
+      "name": "Vihaan Singh",
+      "avatar": "https://i.pravatar.cc/100?img=57",
+      "department": "Information Tech",
+      "semester": 3,
+      "email": "vihaan.singh57@studentmail.edu",
+      "phone": "+91 9283513817",
+      "attendance": 94,
+      "cgpa": 9.3,
+      "status": "Inactive",
+      "skills": [
+        "ML",
+        "Figma",
+        "SQL"
+      ]
+    },
+    {
+      "id": "CSE21B158",
+      "name": "Meera Rao",
+      "avatar": "https://i.pravatar.cc/100?img=58",
+      "department": "Civil",
+      "semester": 4,
+      "email": "meera.rao58@studentmail.edu",
+      "phone": "+91 9117483317",
+      "attendance": 69,
+      "cgpa": 6.8,
+      "status": "Inactive",
+      "skills": [
+        "Figma",
+        "SQL",
+        "ML"
+      ]
+    },
+    {
+      "id": "CSE21B159",
+      "name": "Aditya Reddy",
+      "avatar": "https://i.pravatar.cc/100?img=59",
+      "department": "Computer Science",
+      "semester": 8,
+      "email": "aditya.reddy59@studentmail.edu",
+      "phone": "+91 9430958180",
+      "attendance": 83,
+      "cgpa": 6.8,
+      "status": "Probation",
+      "skills": [
+        "SQL",
+        "Java",
+        "Figma"
+      ]
+    },
+    {
+      "id": "CSE21B160",
+      "name": "Karan Iyer",
+      "avatar": "https://i.pravatar.cc/100?img=60",
+      "department": "Mechanical",
+      "semester": 6,
+      "email": "karan.iyer60@studentmail.edu",
+      "phone": "+91 9827068094",
+      "attendance": 89,
+      "cgpa": 7.2,
+      "status": "Active",
+      "skills": [
+        "Cloud",
+        "React",
+        "Java"
+      ]
+    }
+  ],
+  "total": 60
+}

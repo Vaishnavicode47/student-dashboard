@@ -1,0 +1,34 @@
+{
+  "courses": [
+    {
+      "id": "c1", "name": "Data Structures & Algorithms", "faculty": "Dr. R. Menon", "credits": 4, "rating": 4.8,
+      "students": 210, "progress": 72, "thumbnail": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80",
+      "modules": 12, "assignments": 6, "quizzes": 4
+    },
+    {
+      "id": "c2", "name": "Operating Systems", "faculty": "Prof. K. Iyer", "credits": 4, "rating": 4.5,
+      "students": 185, "progress": 55, "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "modules": 10, "assignments": 5, "quizzes": 3
+    },
+    {
+      "id": "c3", "name": "Database Systems", "faculty": "Dr. S. Rao", "credits": 3, "rating": 4.7,
+      "students": 198, "progress": 88, "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600&q=80",
+      "modules": 9, "assignments": 7, "quizzes": 5
+    },
+    {
+      "id": "c4", "name": "Computer Networks", "faculty": "Prof. A. Verma", "credits": 3, "rating": 4.3,
+      "students": 176, "progress": 40, "thumbnail": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80",
+      "modules": 11, "assignments": 4, "quizzes": 4
+    },
+    {
+      "id": "c5", "name": "Artificial Intelligence", "faculty": "Dr. N. Kapoor", "credits": 4, "rating": 4.9,
+      "students": 240, "progress": 63, "thumbnail": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=600&q=80",
+      "modules": 14, "assignments": 8, "quizzes": 6
+    },
+    {
+      "id": "c6", "name": "Cloud Computing", "faculty": "Prof. D. Bhatt", "credits": 3, "rating": 4.6,
+      "students": 152, "progress": 25, "thumbnail": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80",
+      "modules": 8, "assignments": 3, "quizzes": 2
+    }
+  ]
+}

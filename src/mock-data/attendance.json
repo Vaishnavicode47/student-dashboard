@@ -1,0 +1,793 @@
+{
+  "summary": {
+    "overall": 92,
+    "present": 200,
+    "absent": 12,
+    "leave": 6,
+    "late": 4
+  },
+  "heatmap": [
+    {
+      "date": "2026-01-01",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-02",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-03",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-04",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-05",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-06",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-07",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-08",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-09",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-10",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-11",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-12",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-13",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-14",
+      "status": "absent"
+    },
+    {
+      "date": "2026-01-15",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-16",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-17",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-18",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-19",
+      "status": "absent"
+    },
+    {
+      "date": "2026-01-20",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-21",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-22",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-23",
+      "status": "absent"
+    },
+    {
+      "date": "2026-01-24",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-25",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-01-26",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-27",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-28",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-29",
+      "status": "absent"
+    },
+    {
+      "date": "2026-01-30",
+      "status": "present"
+    },
+    {
+      "date": "2026-01-31",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-01",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-02",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-03",
+      "status": "leave"
+    },
+    {
+      "date": "2026-02-04",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-05",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-06",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-07",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-08",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-09",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-10",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-11",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-12",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-13",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-14",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-15",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-16",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-17",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-18",
+      "status": "absent"
+    },
+    {
+      "date": "2026-02-19",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-20",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-21",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-22",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-02-23",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-24",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-25",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-26",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-27",
+      "status": "present"
+    },
+    {
+      "date": "2026-02-28",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-01",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-02",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-03",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-04",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-05",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-06",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-07",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-08",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-09",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-10",
+      "status": "leave"
+    },
+    {
+      "date": "2026-03-11",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-12",
+      "status": "absent"
+    },
+    {
+      "date": "2026-03-13",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-14",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-15",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-16",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-18",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-19",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-20",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-21",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-22",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-23",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-24",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-25",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-26",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-27",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-28",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-29",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-03-30",
+      "status": "present"
+    },
+    {
+      "date": "2026-03-31",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-01",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-02",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-03",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-04",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-05",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-06",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-07",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-08",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-09",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-10",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-11",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-12",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-13",
+      "status": "leave"
+    },
+    {
+      "date": "2026-04-14",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-15",
+      "status": "absent"
+    },
+    {
+      "date": "2026-04-16",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-17",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-18",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-19",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-20",
+      "status": "leave"
+    },
+    {
+      "date": "2026-04-21",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-22",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-23",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-24",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-25",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-26",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-04-27",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-28",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-29",
+      "status": "present"
+    },
+    {
+      "date": "2026-04-30",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-01",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-02",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-03",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-04",
+      "status": "absent"
+    },
+    {
+      "date": "2026-05-05",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-06",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-07",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-08",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-09",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-10",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-11",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-12",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-13",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-14",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-15",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-16",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-17",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-18",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-19",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-20",
+      "status": "absent"
+    },
+    {
+      "date": "2026-05-21",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-22",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-23",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-24",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-25",
+      "status": "absent"
+    },
+    {
+      "date": "2026-05-26",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-27",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-28",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-29",
+      "status": "present"
+    },
+    {
+      "date": "2026-05-30",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-05-31",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-01",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-02",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-03",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-04",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-05",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-06",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-07",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-08",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-09",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-10",
+      "status": "absent"
+    },
+    {
+      "date": "2026-06-11",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-12",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-13",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-14",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-15",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-16",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-17",
+      "status": "leave"
+    },
+    {
+      "date": "2026-06-18",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-19",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-20",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-21",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-22",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-23",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-24",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-25",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-26",
+      "status": "present"
+    },
+    {
+      "date": "2026-06-27",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-28",
+      "status": "holiday"
+    },
+    {
+      "date": "2026-06-29",
+      "status": "present"
+    }
+  ],
+  "subjectwise": [
+    {
+      "subject": "Data Structures",
+      "present": 42,
+      "total": 45,
+      "percent": 93
+    },
+    {
+      "subject": "Operating Systems",
+      "present": 38,
+      "total": 44,
+      "percent": 86
+    },
+    {
+      "subject": "Database Systems",
+      "present": 41,
+      "total": 43,
+      "percent": 95
+    },
+    {
+      "subject": "Computer Networks",
+      "present": 35,
+      "total": 42,
+      "percent": 83
+    },
+    {
+      "subject": "Artificial Intelligence",
+      "present": 44,
+      "total": 46,
+      "percent": 96
+    }
+  ],
+  "monthly": [
+    {
+      "month": "Jan",
+      "attendance": 88
+    },
+    {
+      "month": "Feb",
+      "attendance": 90
+    },
+    {
+      "month": "Mar",
+      "attendance": 86
+    },
+    {
+      "month": "Apr",
+      "attendance": 91
+    },
+    {
+      "month": "May",
+      "attendance": 93
+    },
+    {
+      "month": "Jun",
+      "attendance": 92
+    }
+  ],
+  "prediction": {
+    "projected": 91.4,
+    "note": "On track to maintain eligibility if attendance stays above 85% this month."
+  }
+}

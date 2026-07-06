@@ -1,0 +1,40 @@
+{
+  "name": "Ananya Sharma",
+  "rollNumber": "CSE21B045",
+  "department": "Computer Science & Engineering",
+  "semester": "6th Semester",
+  "email": "ananya.sharma@studentmail.edu",
+  "phone": "+91 98450 22190",
+  "address": "42, Lakeview Residency, Bengaluru, KA",
+  "cover": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=80",
+  "avatar": null,
+  "cgpa": 8.7,
+  "attendance": 92,
+  "academics": [
+    { "semester": "S1", "gpa": 7.8 }, { "semester": "S2", "gpa": 8.0 },
+    { "semester": "S3", "gpa": 8.1 }, { "semester": "S4", "gpa": 8.3 },
+    { "semester": "S5", "gpa": 8.5 }, { "semester": "S6", "gpa": 8.7 }
+  ],
+  "courses": ["Data Structures", "Operating Systems", "Database Systems", "Computer Networks", "Artificial Intelligence"],
+  "achievements": [
+    { "title": "Winner - Smart India Hackathon", "year": "2025" },
+    { "title": "Dean's List", "year": "2024, 2025" },
+    { "title": "Best Paper Award, IEEE Student Conf.", "year": "2025" }
+  ],
+  "certificates": [
+    { "title": "Cloud Fundamentals", "issuer": "AWS Academy", "date": "2026-03-10" },
+    { "title": "Machine Learning Specialization", "issuer": "Coursera", "date": "2025-11-02" }
+  ],
+  "skills": ["React", "Python", "Node.js", "SQL", "TensorFlow", "Figma"],
+  "documents": [
+    { "name": "10th Marksheet.pdf", "size": "1.2 MB" },
+    { "name": "12th Marksheet.pdf", "size": "1.4 MB" },
+    { "name": "Aadhar Card.pdf", "size": "0.8 MB" }
+  ],
+  "projects": [
+    { "title": "Campus Navigation App", "description": "AR-based indoor navigation for the campus using React Native.", "tech": ["React Native", "ARKit"] },
+    { "title": "Attendance via Face Recognition", "description": "OpenCV based smart attendance system.", "tech": ["Python", "OpenCV"] }
+  ],
+  "fees": { "total": 180000, "paid": 135000, "due": 45000, "dueDate": "2026-08-15" },
+  "emergencyContact": { "name": "Rajesh Sharma", "relation": "Father", "phone": "+91 98450 11111" }
+}
